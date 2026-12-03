@@ -53,10 +53,10 @@ The vendored compatibility closure lives at `apps/api/src/internal/vendor_core/`
 ## Setup
 
 ```bash
-# Python API and verification tooling
+## Python API and verification tooling
 python -m pip install -e ".[dev]"
 
-# Dashboard (the only Node package in this repository)
+## Dashboard (the only Node package in this repository)
 cd apps/web
 npm ci
 ```
