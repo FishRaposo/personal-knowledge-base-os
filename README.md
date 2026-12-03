@@ -136,3 +136,6 @@ Historical plans and the initial 100-test implementation snapshot are retained i
 ## License
 
 MIT
+---
+
+Built by [Vinícius Raposo](https://fishraposo.github.io) — more work, and contact for fixed-price engagements.
