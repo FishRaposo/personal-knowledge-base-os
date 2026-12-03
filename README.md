@@ -1,5 +1,18 @@
 # Personal Knowledge Base OS
 
+**A local knowledge base with backlinks and citation-grounded chat.**
+
+Notes you cannot query are notes you cannot use. This runs locally, keeps explicit backlinks between notes, and answers only from what it can cite.
+
+[**Live demo**](https://fishraposo.github.io/projects/personal-knowledge-base-os)
+
+## What you get
+
+- Local-first storage — your notes stay on your machine
+- Backlinks as first-class data
+- Answers with citations, and refusal when the corpus is silent
+
+---
 ![Python](https://img.shields.io/badge/Python-3.10+-3776ab?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.100+-009688?logo=fastapi&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-dashboard-3178c6?logo=typescript&logoColor=white)
